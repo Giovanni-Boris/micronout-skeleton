@@ -2,6 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/micronautguide.main.iml" filepath="$PROJECT_DIR$/.idea/modules/micronautguide.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/micronautguide.test.iml" filepath="$PROJECT_DIR$/.idea/modules/micronautguide.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/micronout.iml" filepath="$PROJECT_DIR$/.idea/micronout.iml" />
     </modules>
   </component>

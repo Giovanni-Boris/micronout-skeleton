@@ -1,0 +1,52 @@
+micronaut:
+  application:
+    name: memory-demo
+    fail-fast: true
+  server:
+    port: 8080
+  metrics:
+    enabled: true
+    export:
+      statsd:
+        enabled: false
+
+r2dbc:
+  datasources:
+    default:
+      url: r2dbc:postgresql://localhost:5432/mydatabase
+      username: postgres
+      password: password
+      pool:
+        enabled: true
+        initial-size: 5
+        max-size: 10
+
+
+datasources:
+  default:
+    jdbc-url: jdbc:postgresql://localhost:5432/mydatabase
+    username: postgres
+    password: password
+
+
+flyway:
+  datasources:
+    default:
+      enabled: true
+      locations:
+        - classpath:db/migration/2024
+        - classpath:db/migration/2025
+
+
+logger:
+  levels:
+    com.example: TRACE
+    io.micronaut.r2dbc: TRACE
+  enabled: true
+
+endpoints:
+  all:
+    enabled: true
+  metrics:
+    enabled: true
+    sensitive: false
